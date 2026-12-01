@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "aestimo/estimator",
+	"version": "1.0.0",
+	"title": "Aestimo Pricing Estimator",
+	"category": "widgets",
+	"icon": "calculator",
+	"description": "Your payroll and bookkeeping pricing estimator from Aestimo.",
+	"keywords": [ "pricing", "estimate", "calculator", "bookkeeping", "payroll" ],
+	"textdomain": "aestimo-pricing-estimator",
+	"attributes": {
+		"firm": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "file:./index.js"
+}
